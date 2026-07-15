@@ -3,7 +3,8 @@
 `AltnauticaCommand-0.33.0-amd64.deb` paketinden çıkarılmış **derlenmiş/paketlenmiş**
 uygulama. İHA yer kontrol istasyonu + gecekondu hasar tespiti paneli.
 
-Kurulum, klonlama (model Git LFS ile) ve çalıştırma: **[KURULUM.md](./KURULUM.md)**
+- Kurulum, klonlama (model Git LFS ile) ve çalıştırma: **[KURULUM.md](./KURULUM.md)**
+- Sistem mimarisi ve değişiklik kaydı: **[MIMARI.md](./MIMARI.md)**
 
 Hızlı başlangıç:
 
