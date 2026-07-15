@@ -10,7 +10,8 @@ Hızlı başlangıç:
 ```bash
 git lfs install && git clone https://github.com/ye5il/ihapanel.git
 cd ihapanel && git lfs pull
-cd standalone && PORT=4000 node server.js   # → http://localhost:4000
+cd standalone && npm install                # node_modules depoda yok
+PORT=4000 node server.js                    # → http://localhost:4000
 ```
 
 Lisans: GPL-3.0-only

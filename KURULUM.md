@@ -38,14 +38,19 @@ git lfs pull        # best.pt'yi indirir (~212 MB)
 
 ### 1) Web paneli (Electron'suz — en sağlam yol)
 
-`standalone/` kendi bağımlılıklarıyla geldiği için ek kurulum gerekmez:
+> **Not:** `node_modules` depoya dahil değil (git temiz kalsın diye). Taze bir
+> klonda önce bağımlılıkları kurman gerekir:
 
 ```bash
 cd standalone
+npm install                       # ilk sefer; node_modules'ı oluşturur
 PORT=4000 HOSTNAME=127.0.0.1 NODE_ENV=production node server.js
 ```
 
-Tarayıcıda aç: <http://localhost:4000>  *(doğrulandı: HTTP 200)*
+Tarayıcıda aç: <http://localhost:4000>  *(doğrulandı: node_modules mevcutken HTTP 200)*
+
+`~/Desktop/ata-deb/ihapanel/` içindeki yerel çalışma kopyanda `node_modules`
+zaten diskte olduğu için `npm install` olmadan direkt `node server.js` çalışır.
 
 ### 2) Hasar tespiti (vision) servisi
 
