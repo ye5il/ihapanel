@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/ap-periph-manifest/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/home/cinar/Desktop/yenipanel/src/app/api/ap-periph-manifest/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

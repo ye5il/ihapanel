@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/betaflight/targets/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/home/cinar/Desktop/yenipanel/src/app/api/betaflight/targets/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

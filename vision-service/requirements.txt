@@ -1,0 +1,8 @@
+# Gecekondu hasar tespiti çıkarım servisi.
+# torch'u önce kendi CUDA indeksinden kurmak gerekebilir:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+ultralytics==8.4.80
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pillow>=10.0

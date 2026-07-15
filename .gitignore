@@ -1,0 +1,15 @@
+# Bağımlılıklar — diskte kalır (yerelde çalışmak için) ama depoya girmez
+node_modules/
+
+# Python sanal ortamı ve önbellek
+vision-service/.venv/
+vision-service/__pycache__/
+vision-service/models/
+
+# Çalışma zamanı çıktıları — kod değil
+standalone/public/ata-frames/
+standalone/public/scan/
+
+# OS / editör / log
+.DS_Store
+*.log

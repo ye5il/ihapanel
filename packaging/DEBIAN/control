@@ -1,0 +1,14 @@
+Package: altnautica-command
+Version: 0.33.0
+License: GPL-3.0-only
+Vendor: Cinar <cinarlauda@gmail.com>
+Architecture: amd64
+Maintainer: Cinar <cinarlauda@gmail.com>
+Installed-Size: 2041256
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://github.com/emirhan-oner/AtaUav
+Description: 
+  Altnautica Command — Open-source Ground Control Station for autonomous drones

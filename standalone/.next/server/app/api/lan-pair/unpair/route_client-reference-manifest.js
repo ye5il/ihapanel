@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/lan-pair/unpair/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/home/cinar/Desktop/yenipanel/src/app/api/lan-pair/unpair/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

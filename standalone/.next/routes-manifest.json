@@ -1,0 +1,385 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    },
+    {
+      "source": "/history",
+      "destination": "/flight-logs",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/history(?:/)?$"
+    },
+    {
+      "source": "/history/:path*",
+      "destination": "/flight-logs/:path*",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/history(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(self), usb=(self), serial=(self)"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' http://127.0.0.1:* ws://127.0.0.1:* http://localhost:* ws://localhost:* http: ws: https: wss:; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+        }
+      ],
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/community/changelog/[id]",
+      "regex": "^/community/changelog/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/community/changelog/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/config/plugins/browse/[id]",
+      "regex": "^/config/plugins/browse/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/config/plugins/browse/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/config/plugins/[id]",
+      "regex": "^/config/plugins/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/config/plugins/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/ados-manifest",
+      "regex": "^/api/ados\\-manifest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ados\\-manifest(?:/)?$"
+    },
+    {
+      "page": "/api/ap-periph-manifest",
+      "regex": "^/api/ap\\-periph\\-manifest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ap\\-periph\\-manifest(?:/)?$"
+    },
+    {
+      "page": "/api/ata/frame",
+      "regex": "^/api/ata/frame(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ata/frame(?:/)?$"
+    },
+    {
+      "page": "/api/ata/frames",
+      "regex": "^/api/ata/frames(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ata/frames(?:/)?$"
+    },
+    {
+      "page": "/api/ata/image",
+      "regex": "^/api/ata/image(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ata/image(?:/)?$"
+    },
+    {
+      "page": "/api/ata/time",
+      "regex": "^/api/ata/time(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ata/time(?:/)?$"
+    },
+    {
+      "page": "/api/auth",
+      "regex": "^/api/auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth(?:/)?$"
+    },
+    {
+      "page": "/api/betaflight/builds",
+      "regex": "^/api/betaflight/builds(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/betaflight/builds(?:/)?$"
+    },
+    {
+      "page": "/api/betaflight/options",
+      "regex": "^/api/betaflight/options(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/betaflight/options(?:/)?$"
+    },
+    {
+      "page": "/api/betaflight/targets",
+      "regex": "^/api/betaflight/targets(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/betaflight/targets(?:/)?$"
+    },
+    {
+      "page": "/api/firmware",
+      "regex": "^/api/firmware(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/firmware(?:/)?$"
+    },
+    {
+      "page": "/api/lan-pair/claim",
+      "regex": "^/api/lan\\-pair/claim(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/lan\\-pair/claim(?:/)?$"
+    },
+    {
+      "page": "/api/lan-pair/discover",
+      "regex": "^/api/lan\\-pair/discover(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/lan\\-pair/discover(?:/)?$"
+    },
+    {
+      "page": "/api/lan-pair/probe",
+      "regex": "^/api/lan\\-pair/probe(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/lan\\-pair/probe(?:/)?$"
+    },
+    {
+      "page": "/api/lan-pair/unpair",
+      "regex": "^/api/lan\\-pair/unpair(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/lan\\-pair/unpair(?:/)?$"
+    },
+    {
+      "page": "/api/manifest",
+      "regex": "^/api/manifest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/manifest(?:/)?$"
+    },
+    {
+      "page": "/api/photos",
+      "regex": "^/api/photos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/photos(?:/)?$"
+    },
+    {
+      "page": "/api/pid-analysis",
+      "regex": "^/api/pid\\-analysis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/pid\\-analysis(?:/)?$"
+    },
+    {
+      "page": "/api/px4/releases",
+      "regex": "^/api/px4/releases(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/px4/releases(?:/)?$"
+    },
+    {
+      "page": "/api/vision/detect",
+      "regex": "^/api/vision/detect(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vision/detect(?:/)?$"
+    },
+    {
+      "page": "/api/vision/health",
+      "regex": "^/api/vision/health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vision/health(?:/)?$"
+    },
+    {
+      "page": "/api/vision/tiles",
+      "regex": "^/api/vision/tiles(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vision/tiles(?:/)?$"
+    },
+    {
+      "page": "/ata-panel",
+      "regex": "^/ata\\-panel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/ata\\-panel(?:/)?$"
+    },
+    {
+      "page": "/command",
+      "regex": "^/command(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/command(?:/)?$"
+    },
+    {
+      "page": "/community",
+      "regex": "^/community(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/community(?:/)?$"
+    },
+    {
+      "page": "/community/changelog",
+      "regex": "^/community/changelog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/community/changelog(?:/)?$"
+    },
+    {
+      "page": "/community/contact",
+      "regex": "^/community/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/community/contact(?:/)?$"
+    },
+    {
+      "page": "/config",
+      "regex": "^/config(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config(?:/)?$"
+    },
+    {
+      "page": "/config/data",
+      "regex": "^/config/data(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/data(?:/)?$"
+    },
+    {
+      "page": "/config/firmware",
+      "regex": "^/config/firmware(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/firmware(?:/)?$"
+    },
+    {
+      "page": "/config/input",
+      "regex": "^/config/input(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/input(?:/)?$"
+    },
+    {
+      "page": "/config/notifications",
+      "regex": "^/config/notifications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/notifications(?:/)?$"
+    },
+    {
+      "page": "/config/operator",
+      "regex": "^/config/operator(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/operator(?:/)?$"
+    },
+    {
+      "page": "/config/plugins",
+      "regex": "^/config/plugins(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/plugins(?:/)?$"
+    },
+    {
+      "page": "/config/plugins/browse",
+      "regex": "^/config/plugins/browse(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/plugins/browse(?:/)?$"
+    },
+    {
+      "page": "/config/theme",
+      "regex": "^/config/theme(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/theme(?:/)?$"
+    },
+    {
+      "page": "/config/video",
+      "regex": "^/config/video(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/config/video(?:/)?$"
+    },
+    {
+      "page": "/flight-logs",
+      "regex": "^/flight\\-logs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/flight\\-logs(?:/)?$"
+    },
+    {
+      "page": "/flight-logs/reports",
+      "regex": "^/flight\\-logs/reports(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/flight\\-logs/reports(?:/)?$"
+    },
+    {
+      "page": "/hud",
+      "regex": "^/hud(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/hud(?:/)?$"
+    },
+    {
+      "page": "/pair",
+      "regex": "^/pair(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pair(?:/)?$"
+    },
+    {
+      "page": "/plan",
+      "regex": "^/plan(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/plan(?:/)?$"
+    },
+    {
+      "page": "/simulate",
+      "regex": "^/simulate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/simulate(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

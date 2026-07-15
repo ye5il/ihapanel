@@ -1,0 +1,2 @@
+# Model ağırlıkları Git LFS ile — GitHub 100MB dosya sınırını aşar
+*.pt filter=lfs diff=lfs merge=lfs -text

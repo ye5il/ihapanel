@@ -1,0 +1,4 @@
+owner: altnautica
+repo: ADOSMissionControl
+provider: github
+updaterCacheDirName: altnautica-command-updater

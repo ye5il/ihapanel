@@ -1,0 +1,1 @@
+"use strict";exports.id=82,exports.ids=[82],exports.modules={40082:(a,b,c)=>{c.d(b,{mockPluginInstall:()=>d});async function d(a,b){return await new Promise(a=>setTimeout(a,1e3)),{transport:a,jobId:`demo-${Date.now().toString(36)}`,pluginId:b.manifest.pluginId,pluginName:b.manifest.name,deviceId:b.deviceId,notice:"cloud"===a?"Demo mode: simulated cloud relay.":void 0}}}};

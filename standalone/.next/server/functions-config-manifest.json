@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/lan-pair/claim": {},
+    "/api/lan-pair/discover": {},
+    "/api/lan-pair/probe": {},
+    "/api/lan-pair/unpair": {}
+  }
+}
